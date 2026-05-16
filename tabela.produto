@@ -1,0 +1,67 @@
+-- =========================================
+-- CRIAÇÃO DA TABELA PRODUTO
+-- =========================================
+
+CREATE TABLE PRODUTO (
+    ID_Produto INT AUTO_INCREMENT PRIMARY KEY,
+    Nome VARCHAR(100) NOT NULL,
+    Descricao TEXT,
+    Preco_Venda DECIMAL(10,2) NOT NULL,
+    Custo_Unitario DECIMAL(10,2)
+);
+
+-- =========================================
+-- CADASTRO DE PRODUTOS DO CATÁLOGO
+-- =========================================
+
+INSERT INTO PRODUTO 
+    (Nome, Descricao, Preco_Venda, Custo_Unitario)
+VALUES
+
+-- 1. Brigadeiro
+(
+    'Brigadeiro',
+    'Classico feito com leite condensado, chocolate em po e manteiga, finalizado com granulado. Preco por unidade.',
+    2.50,
+    0.70
+),
+
+-- 2. Doce de leite Ninho e Nutella
+(
+    'Doce de leite Ninho e Nutella',
+    'Docinho feito com leite Ninho e recheado com Nutella. Preco por unidade.',
+    3.50,
+    0.84
+),
+
+-- 3. Bolo de cenoura com calda de chocolate
+(
+    'Bolo de cenoura com calda de chocolate',
+    'Fatia de bolo de cenoura com cobertura de calda de chocolate meio amargo.',
+    6.00,
+    NULL
+),
+
+-- 4. Torta de morango
+(
+    'Torta de morango',
+    'Tartelete com creme de leite ninho e morangos. Preco por fatia.',
+    8.00,
+    NULL
+),
+
+-- 5. Bolo de chocolate com recheio de coco
+(
+    'Bolo de chocolate c/ recheio de coco',
+    'Pedaco de bolo de chocolate umido, recheado com creme de coco e cobertura de brigadeiro.',
+    7.00,
+    NULL
+),
+
+-- 6. Brownie
+(
+    'Brownie',
+    'Quadrado de brownie denso e chocolatudo, com casquinha crocante e interior macio. Preco por unidade.',
+    6.50,
+    NULL
+);
